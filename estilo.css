@@ -20,6 +20,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 22px}nav a{padding:10px 0}
 .btn{display:inline-block;background:var(--yel);color:#10192b;font-weight:600;padding:12px 22px;border-radius:6px;text-decoration:none}
 .txt{display:grid;gap:18px;max-width:62ch}.teal{background:var(--teal)}
 .big{display:flex;flex-wrap:wrap;gap:20px 44px}.big b{display:block;font-size:clamp(34px,5vw,54px);line-height:1.1;font-weight:800;color:var(--red)}.big span{color:var(--soft);font-size:15px;display:block;max-width:15em}
+.res{max-width:68ch;font-size:19px}#quien+section>.in{padding-top:0}
 .note,figcaption{font-size:14px;color:var(--soft)}.teal .note{color:inherit}figcaption{padding-top:8px}
 .pics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}.pics img{aspect-ratio:3/4;object-fit:cover;border-radius:6px}.pics .ancha{grid-column:1/-1}.pics .ancha img{aspect-ratio:auto}
 .rows li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid var(--line)}.teal .rows li{border-color:color-mix(in srgb,currentColor 35%,transparent)}.rows time,.rows b{font-weight:600}
